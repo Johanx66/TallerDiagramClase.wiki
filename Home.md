@@ -1,6 +1,6 @@
 #Taller Diagrama de Clases
 ## Contexto 
-Aquí va el contexto 
+Se realizo los diagramas de Robot y tienda
 
 ## Integrantes
 | Código | Nombre    |
